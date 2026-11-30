@@ -2,6 +2,8 @@
 
 **Projet individuel BDML3 · Data Visualization, Data Storytelling & Business Intelligence**
 
+**Application en ligne : https://dechets-menagers-sinoe.streamlit.app/**
+
 Un tableau de bord Streamlit d'aide à la décision qui répond à une question :
 
 > **Où les ordures ménagères résiduelles restent-elles trop élevées en France, progressent-elles assez vite, et
